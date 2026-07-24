@@ -36,8 +36,8 @@ I believe in learning through projects, research, and continuous improvement of 
 - React.js (Basic)
 
 ### Backend
-- Node.js (Learning)
-- Express.js (Learning)
+- Node.js 
+- Express.js 
 
 ### Database
 - MySQL
