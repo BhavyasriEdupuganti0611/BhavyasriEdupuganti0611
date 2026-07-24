@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi 👋, I'm Bhavyasri Edupuganti
 
-<!--
-**BhavyasriEdupuganti0611/BhavyasriEdupuganti0611** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Computer Science Undergraduate
 
-Here are some ideas to get you started:
+🎓 B.Tech in Computer Science and Engineering at **Gokaraju Rangaraju Institute of Engineering and Technology (GRIET)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Software Development, AI/ML, and Web Development.
+
+🌱 Currently learning Full Stack Development and building real-world projects.
+
+📍 Hyderabad, India
+
+📫 Email: **ebhavya2005@gmail.com**
